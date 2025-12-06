@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hex Match</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-bar">
+    <div class="top-bar-content">
+      <h1>Hex Match</h1>
+      <div class="top-bar-right">
+        <div class="score-display">
+          <div id="score">Score: 0</div>
+          <div id="combo"></div>
+        </div>
+        <div class="queue-section">
+          <span class="queue-label">Next:</span>
+          <div class="queue-tiles" id="queue"></div>
+        </div>
+        <button id="new-round">New Round</button>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">☀️</button>
+        <button id="help-btn" class="help-btn" aria-label="Help">?</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="game-wrapper">
+    <div class="board-container">
+      <canvas id="board"></canvas>
+    </div>
+  </div>
+
+  <div id="help-modal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <h2>Hex Match</h2>
+      <div class="instructions">
+        <h3>How to play</h3>
+        <ul>
+          <li>Tap an empty hex to place the next tile from the queue.</li>
+          <li>3+ touching tiles of the same color disappear.</li>
+          <li>A random tile spawns every 10 seconds.</li>
+          <li>The round ends when there are no empty spaces left.</li>
+        </ul>
+        <p>Go for big cascades. Style points are entirely imaginary, sadly.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
